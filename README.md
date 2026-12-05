@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.2` (2026-09-11)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 23,605 · **Forks**: 8,601 · **Open issues**: 11,488 · **Contributors**: 1,687
+- **Stars**: 23,616 · **Forks**: 8,602 · **Open issues**: 11,490 · **Contributors**: 1,687
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 17653 · **Open PRs**: 436 · **Closed issues**: 10448 · **Open issues**: 1040 · **Commits**: 55738
+- **Releases**: 103 · **Merged PRs**: 17655 · **Open PRs**: 435 · **Closed issues**: 10449 · **Open issues**: 1041 · **Commits**: 55740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 62 | 38 | 17 | 14 | 113 |
-| last60d | 2026-10-05 | 0 | 134 | 51 | 31 | 25 | 280 |
-| 90d | 2026-09-05 | 1 | 213 | 69 | 40 | 36 | 426 |
-| last180d | 2026-06-07 | 3 | 449 | 106 | 112 | 75 | 972 |
-| 360d | 2025-12-09 | 6 | 942 | 169 | 275 | 140 | 2225 |
-| last720d | 2024-12-14 | 13 | 1770 | 216 | 622 | 251 | 4058 |
+| 30d | 2026-11-05 | 0 | 61 | 36 | 16 | 16 | 115 |
+| last60d | 2026-10-06 | 0 | 133 | 50 | 31 | 27 | 282 |
+| 90d | 2026-09-06 | 1 | 213 | 67 | 41 | 37 | 428 |
+| last180d | 2026-06-08 | 3 | 450 | 105 | 113 | 76 | 974 |
+| 360d | 2025-12-10 | 6 | 944 | 168 | 274 | 140 | 2227 |
+| last720d | 2024-12-15 | 12 | 1771 | 215 | 622 | 252 | 4036 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for matplotlib lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:26:48Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:07:40Z._
