@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,621 · **Forks**: 8,604 · **Open issues**: 11,494 · **Contributors**: 1,687
+- **Stars**: 23,631 · **Forks**: 8,604 · **Open issues**: 11,494 · **Contributors**: 1,686
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 17656 · **Open PRs**: 436 · **Closed issues**: 10448 · **Open issues**: 1046 · **Commits**: 55741
+- **Releases**: 103 · **Merged PRs**: 17656 · **Open PRs**: 439 · **Closed issues**: 10451 · **Open issues**: 1043 · **Commits**: 55741
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 59 | 37 | 15 | 21 | 98 |
-| last60d | 2026-10-08 | 0 | 127 | 51 | 31 | 32 | 230 |
-| 90d | 2026-09-08 | 1 | 209 | 68 | 39 | 39 | 377 |
-| last180d | 2026-06-10 | 3 | 439 | 106 | 113 | 79 | 912 |
-| 360d | 2025-12-12 | 6 | 938 | 169 | 270 | 145 | 2188 |
-| last720d | 2024-12-17 | 12 | 1757 | 216 | 615 | 257 | 4020 |
+| 30d | 2026-11-08 | 0 | 56 | 38 | 17 | 19 | 98 |
+| last60d | 2026-10-09 | 0 | 123 | 54 | 33 | 29 | 230 |
+| 90d | 2026-09-09 | 1 | 204 | 71 | 41 | 35 | 377 |
+| last180d | 2026-06-11 | 3 | 438 | 109 | 116 | 76 | 912 |
+| 360d | 2025-12-13 | 6 | 933 | 171 | 270 | 142 | 2188 |
+| last720d | 2024-12-18 | 12 | 1751 | 219 | 618 | 254 | 4010 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for matplotlib lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:40:02Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:09:05Z._
