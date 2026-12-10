@@ -14,12 +14,12 @@ x install matplotlib
 
 ## Code insight
 
-Total: **581,544** lines of code across **2177** files in the top 5 languages.
+Total: **581,549** lines of code across **2177** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 227,939 | 1,110 | 72 | 609 |
-| Python | 218,729 | 27,336 | 37,737 | 913 |
+| Python | 218,734 | 27,336 | 37,740 | 913 |
 | ReStructuredText | 61,299 | 0 | 15,233 | 444 |
 | CHeader | 40,220 | 7,733 | 7,990 | 156 |
 | Cpp | 24,711 | 2,120 | 6,402 | 55 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.2` (2026-09-11)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 23,633 · **Forks**: 8,612 · **Open issues**: 11,497 · **Contributors**: 1,686
+- **Stars**: 23,629 · **Forks**: 8,612 · **Open issues**: 11,498 · **Contributors**: 1,687
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 17660 · **Open PRs**: 447 · **Closed issues**: 10452 · **Open issues**: 1045 · **Commits**: 55746
+- **Releases**: 103 · **Merged PRs**: 17661 · **Open PRs**: 449 · **Closed issues**: 10453 · **Open issues**: 1045 · **Commits**: 55747
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 59 | 46 | 17 | 22 | 104 |
-| last60d | 2026-10-10 | 0 | 122 | 62 | 32 | 32 | 236 |
-| 90d | 2026-09-10 | 1 | 206 | 76 | 40 | 37 | 383 |
-| last180d | 2026-06-12 | 3 | 438 | 117 | 113 | 77 | 918 |
-| 360d | 2025-12-14 | 6 | 936 | 179 | 269 | 145 | 2194 |
-| last720d | 2024-12-19 | 12 | 1751 | 227 | 617 | 256 | 4008 |
+| 30d | 2026-11-10 | 0 | 59 | 47 | 18 | 22 | 106 |
+| last60d | 2026-10-11 | 0 | 120 | 64 | 32 | 32 | 238 |
+| 90d | 2026-09-11 | 1 | 203 | 77 | 40 | 37 | 385 |
+| last180d | 2026-06-13 | 2 | 439 | 117 | 112 | 77 | 920 |
+| 360d | 2025-12-15 | 6 | 934 | 180 | 269 | 145 | 2196 |
+| last720d | 2024-12-20 | 12 | 1743 | 229 | 616 | 256 | 3993 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for matplotlib lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:30:16Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:56:47Z._
