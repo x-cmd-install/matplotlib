@@ -2,28 +2,28 @@ about:
   description: "matplotlib: plotting with Python"
   license: NOASSERTION
   homepage: https://matplotlib.org/stable/
-  head: bcf18b1
+  head: 9a6b983
   archived: false
   latestVersion: "v3.11.2"
   latestRelease: "v3.11.2"
   latestPrerelease: "v3.11.0rc2"
-  collectedAt: 2026-12-25T07:26:09Z
+  collectedAt: 2026-12-26T06:53:20Z
 timeline:
   created: 2011-02-19
-  lastCommit: 2026-12-24
+  lastCommit: 2026-12-25
   lastVersion: 2026-09-11
   lastRelease: 2026-09-11
   lastPrerelease: 2026-05-13
 popularity:
-  star: 23579
+  star: 23584
   watcher: 623
-  fork: 8654
+  fork: 8655
   release: 103
   contributor: 1697
-  pullRequest: 21263
+  pullRequest: 21267
   issue: 11516
 language:
-  Python: 10541525
+  Python: 10541522
   C++: 475497
   Objective-C: 147304
   Jupyter Notebook: 97171
@@ -35,66 +35,66 @@ language:
   Shell: 2361
   TeX: 383
   Lua: 189
-totalBytes: 11338540
+totalBytes: 11338537
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
-    mergedPR: 60
+    mergedPR: 56
     openPR: 56
-    closedIssue: 14
-    openIssue: 29
-    commit: 88
+    closedIssue: 15
+    openIssue: 28
+    commit: 90
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
-    mergedPR: 121
-    openPR: 78
-    closedIssue: 30
-    openIssue: 35
-    commit: 224
+    mergedPR: 120
+    openPR: 77
+    closedIssue: 29
+    openIssue: 34
+    commit: 226
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 0
     mergedPR: 213
     openPR: 88
-    closedIssue: 46
-    openIssue: 42
-    commit: 401
+    closedIssue: 47
+    openIssue: 41
+    commit: 403
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 2
     mergedPR: 448
     openPR: 132
-    closedIssue: 102
-    openIssue: 79
-    commit: 949
+    closedIssue: 103
+    openIssue: 77
+    commit: 951
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 6
-    mergedPR: 965
+    mergedPR: 964
     openPR: 196
     closedIssue: 271
-    openIssue: 144
-    commit: 2270
+    openIssue: 143
+    commit: 2272
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 12
-    mergedPR: 1763
+    mergedPR: 1761
     openPR: 247
-    closedIssue: 624
-    openIssue: 254
-    commit: 4045
+    closedIssue: 625
+    openIssue: 253
+    commit: 4042
 total:
   release: 103
-  mergedPR: 17706
+  mergedPR: 17708
   openPR: 465
-  closedIssue: 10475
-  openIssue: 1041
-  commit: 55845
+  closedIssue: 10476
+  openIssue: 1040
+  commit: 55847
 ---
 path: /home/runner/.x-repo/github.com/matplotlib/matplotlib
-collectedAt: 2026-12-25T07:26:49Z
+collectedAt: 2026-12-26T06:54:06Z
 loc:
   Svg:
     code: 227939
