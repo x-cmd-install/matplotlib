@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.2` (2026-09-11)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 23,579 · **Forks**: 8,654 · **Open issues**: 11,516 · **Contributors**: 1,697
+- **Stars**: 23,584 · **Forks**: 8,655 · **Open issues**: 11,516 · **Contributors**: 1,697
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 17706 · **Open PRs**: 465 · **Closed issues**: 10475 · **Open issues**: 1041 · **Commits**: 55845
+- **Releases**: 103 · **Merged PRs**: 17708 · **Open PRs**: 465 · **Closed issues**: 10476 · **Open issues**: 1040 · **Commits**: 55847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 60 | 56 | 14 | 29 | 88 |
-| last60d | 2026-10-26 | 0 | 121 | 78 | 30 | 35 | 224 |
-| 90d | 2026-09-26 | 0 | 213 | 88 | 46 | 42 | 401 |
-| last180d | 2026-06-28 | 2 | 448 | 132 | 102 | 79 | 949 |
-| 360d | 2025-12-30 | 6 | 965 | 196 | 271 | 144 | 2270 |
-| last720d | 2025-01-04 | 12 | 1763 | 247 | 624 | 254 | 4045 |
+| 30d | 2026-11-26 | 0 | 56 | 56 | 15 | 28 | 90 |
+| last60d | 2026-10-27 | 0 | 120 | 77 | 29 | 34 | 226 |
+| 90d | 2026-09-27 | 0 | 213 | 88 | 47 | 41 | 403 |
+| last180d | 2026-06-29 | 2 | 448 | 132 | 103 | 77 | 951 |
+| 360d | 2025-12-31 | 6 | 964 | 196 | 271 | 143 | 2272 |
+| last720d | 2025-01-05 | 12 | 1761 | 247 | 625 | 253 | 4042 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for matplotlib lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:26:58Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:54:15Z._
